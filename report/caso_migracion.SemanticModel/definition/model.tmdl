@@ -1,0 +1,28 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CL
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Clientes","Peliculas","Datos","Tabla Dólar","Medidas","Calendario1"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Clientes
+ref table Peliculas
+ref table Datos
+ref table DateTableTemplate_de1fa0b7-663d-47a5-a65e-a35dae3743df
+ref table 'Tabla Dólar'
+ref table LocalDateTable_5ecf25fa-f594-4ba3-8f82-e60220070282
+ref table Medidas
+ref table Calendario1
+ref table LocalDateTable_889fc9b1-815a-4884-92b5-0fbd6ee33969
+
+ref role CATEGORIA_NORMAL
+
+ref cultureInfo es-MX
+

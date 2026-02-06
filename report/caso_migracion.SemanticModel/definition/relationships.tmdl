@@ -1,0 +1,27 @@
+relationship AutoDetected_2f78c840-9981-4080-a7a3-3c0453178e9e
+	fromColumn: Datos.RUT
+	toColumn: Clientes.RUT
+
+relationship AutoDetected_03b6c72f-b417-454b-a387-87d628051133
+	fromColumn: Datos.Id_Pelicula
+	toColumn: Peliculas.Id_Pelicula
+
+relationship 0a04150f-9f57-4bd7-a7d2-44c49f97bece
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Tabla Dólar'.Fecha
+	toColumn: LocalDateTable_5ecf25fa-f594-4ba3-8f82-e60220070282.Date
+
+relationship 342f6c2b-d7ad-4b85-a818-594440086494
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Calendario1.Date
+	toColumn: LocalDateTable_889fc9b1-815a-4884-92b5-0fbd6ee33969.Date
+
+relationship 4a918349-0706-02ec-aa6a-97ac4b6c6c14
+	fromColumn: Datos.Fecha_Arriendo
+	toColumn: Calendario1.Date
+
+relationship 82b61a80-159a-1e27-c7a5-d0fbc955942b
+	isActive: false
+	fromColumn: Datos.Fecha_Devolución
+	toColumn: Calendario1.Date
+

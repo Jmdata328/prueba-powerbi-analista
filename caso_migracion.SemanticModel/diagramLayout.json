@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 729.38305001469371,
+            "y": 0
+          },
+          "nodeIndex": "Clientes",
+          "nodeLineageTag": "4aece616-a908-474e-9f76-edb98adc8659",
+          "size": {
+            "height": 442.83821517855347,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 339.3817478587282,
+            "y": 14.813531639326584
+          },
+          "nodeIndex": "Datos",
+          "nodeLineageTag": "cc55901e-3140-4167-9b60-721303c5bab1",
+          "size": {
+            "height": 902.92917710825486,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "Peliculas",
+          "nodeLineageTag": "5d45bb68-dbfa-4070-bf34-dc1344e7951d",
+          "size": {
+            "height": 335.87484613478233,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1017.1133942596604,
+            "y": 301.90542782575614
+          },
+          "nodeIndex": "Tabla Dólar",
+          "nodeLineageTag": "0ff0c5fb-2578-4656-8646-4a7631b7c5b7",
+          "size": {
+            "height": 194.62209938363446,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1406.3830500146937,
+            "y": 324.15000152587891
+          },
+          "nodeIndex": "Medidas",
+          "nodeLineageTag": "72887eff-e0b8-4393-8f1d-f7ffc40e3a67",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 729.26498217779,
+            "y": 709.46353581384824
+          },
+          "nodeIndex": "Calendario1",
+          "nodeLineageTag": "19e88018-bb8b-42cd-aef3-10edcfe00ccb",
+          "size": {
+            "height": 339.76251424538316,
+            "width": 234
+          },
+          "zIndex": 6
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 79.553182037699855,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

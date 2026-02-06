@@ -1,0 +1,7 @@
+role CATEGORIA_NORMAL
+	modelPermission: read
+
+	tablePermission Datos = UPPER(TRIM(Datos[Nombre Categoría])) = "NORMAL"
+
+	annotation PBI_Id = 8c43ca66381c4e21a1a5d1e9cd1029e6
+
